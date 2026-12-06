@@ -36,7 +36,7 @@ type AuthResponse = {
   };
 };
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://dearday-production.up.railway.app/api/auth";
 
 export default function AuthPage({ mode }: AuthPageProps) {
   const navigate = useNavigate();
