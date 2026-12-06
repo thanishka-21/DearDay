@@ -6,18 +6,25 @@ require("dotenv").config();
 const db = require("./config/database");
 const authRoutes = require("./routes/auth");
 const journalRoutes = require("./routes/journal");
+
 const app = express();
 
 // Middleware
-app.use(cors({
-  origin: "http://localhost:5173",
-}));
+app.use(
+  cors({
+    origin: [
+      "http://localhost:5173",
+      "https://dear-day-two.vercel.app",
+    ],
+  })
+);
 
 app.use(express.json());
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
 app.use("/api/journal", journalRoutes);
+
 // Home route
 app.get("/", (req, res) => {
   res.json({
