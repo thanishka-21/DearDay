@@ -1,7 +1,7 @@
 
 import type { JournalEntry } from "./journalStorage";
 
-const API_URL = "http://localhost:5000/api/journal";
+const API_URL = "https://dearday-production.up.railway.app/api/journal";
 
 function getHeaders() {
   const token = localStorage.getItem("dearday_token");
