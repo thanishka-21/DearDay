@@ -44,7 +44,7 @@ import {
   deleteJournalEntry,
 } from "../utils/journalApi";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://dearday-production.up.railway.app/api/auth";
 
 const moods = [
   { label: "Happy", icon: "☀️" },
